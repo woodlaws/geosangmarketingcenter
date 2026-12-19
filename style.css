@@ -2574,3 +2574,53 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .footer-copy--family-sites{display:flex;align-items:center;justify-content:space-between;gap:24px}.footer-copy--family-sites .family-sites--footer{width:min(240px,100%);margin-left:auto;flex:0 0 auto}@media(max-width:700px){.footer-copy--family-sites{flex-direction:column;align-items:stretch;gap:0}.footer-copy--family-sites .family-sites--footer{width:100%;margin-top:24px;margin-left:0}}
 
 .family-site-name strong{min-width:0}.family-external-icon{flex:0 0 auto;align-self:flex-start}
+
+
+/* Marketing diagnosis readability upgrade (2026-12-19): stronger type boxes, darker text, smallest text x1.5 */
+/* 1) 3개 유형 박스 구분 강화 */
+.marketing-diagnosis-upgrade .md-types-section{background:#e6efeb}
+.marketing-diagnosis-upgrade .md-type-card{border:3px solid color-mix(in srgb,var(--type) 70%,#fff);border-top:9px solid var(--type);background:linear-gradient(180deg,color-mix(in srgb,var(--type) 7%,#fff) 0,#fff 55%);box-shadow:0 16px 36px rgba(15,60,45,.15)}
+.marketing-diagnosis-upgrade .md-type-card blockquote{border-left:4px solid var(--type);background:color-mix(in srgb,var(--type) 12%,#fff);color:color-mix(in srgb,var(--type) 80%,#0b1f18)}
+.marketing-diagnosis-upgrade .md-detail{border:2px solid color-mix(in srgb,var(--type) 45%,#fff);border-left:8px solid var(--type);box-shadow:0 14px 32px rgba(15,60,45,.12)}
+.marketing-diagnosis-upgrade .md-detail li{background:color-mix(in srgb,var(--type) 7%,#fff);border:1px solid color-mix(in srgb,var(--type) 22%,#fff)}
+.marketing-diagnosis-upgrade .md-compare-mobile article{border:2px solid color-mix(in srgb,var(--md-local) 50%,#fff);border-top:7px solid var(--md-local);box-shadow:0 12px 28px rgba(15,60,45,.12)}
+.marketing-diagnosis-upgrade .md-compare-mobile article:nth-child(2){border-color:color-mix(in srgb,var(--md-online) 50%,#fff);border-top-color:var(--md-online)}
+.marketing-diagnosis-upgrade .md-compare-mobile article:nth-child(3){border-color:color-mix(in srgb,var(--md-consult) 50%,#fff);border-top-color:var(--md-consult)}
+
+.marketing-diagnosis-upgrade .md-type-card blockquote{font-size:18px!important}
+/* 2) 흐릿한 글씨 진하게 */
+.marketing-diagnosis-upgrade .md-section-desc{color:#2f433b}
+.marketing-diagnosis-upgrade .md-type-card>strong{color:#15302a}
+.marketing-diagnosis-upgrade .md-industries{color:#2f433b}
+.marketing-diagnosis-upgrade .md-type-columns span{color:#2f433b}
+.marketing-diagnosis-upgrade .md-type-columns b{color:#10291f}
+.marketing-diagnosis-upgrade .md-compare-table td{color:#2a3f37}
+.marketing-diagnosis-upgrade .md-compare-table tbody th{color:#10291f}
+.marketing-diagnosis-upgrade .md-compare-mobile dt{color:#10291f}
+.marketing-diagnosis-upgrade .md-compare-mobile dd{color:#2a3f37}
+.marketing-diagnosis-upgrade .md-detail header p{color:#2f433b}
+.marketing-diagnosis-upgrade .md-detail li{color:#2a3f37}
+.marketing-diagnosis-upgrade .diagnosis-benefit-grid p{color:#2c3b57}
+.marketing-diagnosis-upgrade .faq-a p{color:#2c3b57}
+.marketing-diagnosis-upgrade .breadcrumb-bar,.marketing-diagnosis-upgrade .breadcrumb-bar a,.marketing-diagnosis-upgrade .breadcrumb-bar span{color:#45526e}
+.marketing-diagnosis-upgrade .diagnosis-facts span{color:#24323f}
+.marketing-diagnosis-upgrade .md-hero-grid>div:first-child>p{color:#f1f8f5}
+.marketing-diagnosis-upgrade .md-hero-map>div>span{color:#eef6f3}
+.marketing-diagnosis-upgrade .md-diagnosis-start>div>p{color:#f0f7f4}
+.marketing-diagnosis-upgrade .md-diagnosis-start>small{color:#dcebe6}
+.marketing-diagnosis-upgrade .md-final-card>p{color:#eef6f3}
+
+/* 3) 가장 작은 글씨(11~13px) 1.5배 */
+.marketing-diagnosis-upgrade .md-type-number{font-size:16.5px!important}
+.marketing-diagnosis-upgrade .md-type-photo>span{font-size:16.5px!important}
+.marketing-diagnosis-upgrade .md-kicker{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-hero-map>div>span{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-hero-map b{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-hero-map>p{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-hero-map i{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-type-columns span,.marketing-diagnosis-upgrade .md-type-columns b{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-compare-mobile dt{font-size:18px!important}
+.marketing-diagnosis-upgrade .md-industries{font-size:19.5px!important}
+.marketing-diagnosis-upgrade .md-service-links a{font-size:19.5px!important}
+@media(max-width:768px){.marketing-diagnosis-upgrade .md-type-card>strong{font-size:19px!important}}
+@media(max-width:390px){.marketing-diagnosis-upgrade .md-kicker{letter-spacing:.06em}}
