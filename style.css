@@ -2934,3 +2934,112 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .cases-hub-page .ch-blueprint{grid-template-columns:1fr;gap:34px}
 .cases-hub-page .ch-blueprint li:not(:last-child):after,.cases-hub-page .ch-blueprint li:nth-child(3n):after,.cases-hub-page .ch-blueprint li:nth-child(2n):after{display:block;right:auto;top:auto;bottom:-31px;left:50%;transform:translateX(-50%)}
 }
+
+/* ================================================================
+   Services hub readability upgrade (2026-12-31)
+   Small text enlarged to the same scale as /cases and /enterprise
+   (PC: labels 18px, body 19-20px, card titles 23-29px / Mobile: labels 17px, body 18px, titles 22-23px)
+   ================================================================ */
+/* 1. Common */
+.services-hub-page .sh-kicker{font-size:18px;letter-spacing:.1em}
+.services-hub-page .sh-kicker span{width:11px;height:11px}
+.services-hub-page .sh-section-desc{font-size:20px;line-height:1.7}
+
+/* 2. Hero + route map */
+.services-hub-page .sh-hero-desc{font-size:20px}
+.services-hub-page .sh-map-head small{font-size:18px;letter-spacing:.1em}
+.services-hub-page .sh-map-head strong{font-size:29px}
+.services-hub-page .sh-map-flow{gap:10px;padding:16px 18px;font-size:18px}
+
+/* 3. Finder cards */
+.services-hub-page .sh-card-no,.services-hub-page .sh-type{font-size:18px;letter-spacing:.1em}
+.services-hub-page .sh-finder-grid h3{font-size:27px;line-height:1.35}
+.services-hub-page .sh-badges{gap:8px}
+.services-hub-page .sh-badges b{padding:7px 13px;font-size:18px}
+.services-hub-page .sh-card-links a,.services-hub-page .sh-industry-grid article>a{min-height:54px;padding:0 20px;font-size:19px}
+
+/* 4. Service map (offer cards) */
+.services-hub-page .sh-offer-group-head>span{width:58px;height:58px;font-size:22px}
+.services-hub-page .sh-offer-group-head small{font-size:18px;letter-spacing:.1em}
+.services-hub-page .sh-offer-group-head h3{font-size:31px}
+.services-hub-page .sh-offer-card{min-height:0}
+.services-hub-page .sh-offer-badge{min-height:38px;padding:0 14px;font-size:18px}
+.services-hub-page .sh-offer-visual{grid-template-columns:84px 1fr;gap:14px;min-height:0}
+.services-hub-page .sh-offer-visual svg{width:84px;height:66px}
+.services-hub-page .sh-offer-visual>div{gap:8px}
+.services-hub-page .sh-offer-visual i,.services-hub-page .sh-offer-visual b{padding:6px 11px;font-size:18px;line-height:1.35}
+.services-hub-page .sh-offer-card h3{font-size:27px}
+.services-hub-page .sh-offer-copy{min-height:96px;color:#4b6059;font-size:19px;line-height:1.6}
+.services-hub-page .sh-offer-target>strong{margin-bottom:10px;font-size:18px}
+.services-hub-page .sh-offer-target>div{gap:7px}
+.services-hub-page .sh-offer-target span{padding:6px 11px;font-size:18px;line-height:1.4}
+.services-hub-page .sh-offer-result{gap:6px;padding:15px 16px}
+.services-hub-page .sh-offer-result small{font-size:18px}
+.services-hub-page .sh-offer-result b{font-size:20px;line-height:1.45}
+.services-hub-page .sh-offer-card>a{min-height:58px;padding:0 18px;font-size:20px}
+.services-hub-page .sh-offer-card>a span{font-size:22px}
+
+/* 5. Start guide */
+.services-hub-page .sh-choice-grid{gap:14px}
+.services-hub-page .sh-choice-grid li{padding:22px 20px}
+.services-hub-page .sh-choice-grid li>span{width:46px;height:46px;border-radius:13px;font-size:18px}
+.services-hub-page .sh-choice-grid p{margin:16px 0;color:#3f5a51;font-size:20px;line-height:1.55}
+.services-hub-page .sh-choice-grid a{font-size:19px;line-height:1.4}
+.services-hub-page .sh-choice-grid li>div{gap:8px}
+.services-hub-page .sh-choice-cta strong{font-size:24px}
+
+/* 6. By business type */
+.services-hub-page .sh-industry-grid h3{font-size:28px}
+.services-hub-page .sh-industry-grid .target{min-height:58px;color:#5d6f69;font-size:18px}
+.services-hub-page .sh-industry-grid li{padding-left:46px}
+.services-hub-page .sh-industry-grid li:before{left:-17px;top:6px;width:32px;height:32px;font-size:16px}
+
+/* 7. Right order / process */
+.services-hub-page .sh-priority-steps span{font-size:18px}
+.services-hub-page .sh-priority-steps h3{font-size:24px}
+.services-hub-page .sh-process-grid span{font-size:18px}
+.services-hub-page .sh-process-grid h3{font-size:23px}
+
+/* 8. Consulting / final */
+.services-hub-page .sh-consulting-grid>div>p{font-size:20px}
+.services-hub-page .sh-chat .answer small{font-size:18px}
+.services-hub-page .sh-final-card>p{font-size:20px}
+.services-hub-page .sh-final-section .btn-kakao span{font-size:20px}
+.services-hub-page .sh-final-section .btn-kakao .kakao-wordmark{font-size:14px}
+
+/* Narrow desktop: 5 start-guide boxes would get too thin */
+@media(max-width:1240px) and (min-width:1025px){
+.services-hub-page .sh-choice-grid{grid-template-columns:repeat(6,minmax(0,1fr))}
+.services-hub-page .sh-choice-grid li{grid-column:span 2}
+.services-hub-page .sh-choice-grid li:nth-child(4){grid-column:2/span 2}
+.services-hub-page .sh-priority-steps{grid-template-columns:repeat(3,1fr);align-items:stretch}
+.services-hub-page .sh-priority-steps li,.services-hub-page .sh-priority-steps li:nth-child(n){min-height:240px}
+.services-hub-page .sh-process-grid{grid-template-columns:repeat(3,1fr);gap:22px 14px}
+.services-hub-page .sh-process-grid li:nth-child(3):after{display:none}
+}
+/* Mobile */
+@media(max-width:767px){
+.services-hub-page .sh-kicker{font-size:17px}
+.services-hub-page .sh-section-desc,.services-hub-page .sh-hero-desc,.services-hub-page .sh-hero-highlight{font-size:18px}
+.services-hub-page .sh-map-head small{font-size:17px}
+.services-hub-page .sh-map-head strong{font-size:25px}
+.services-hub-page .sh-map-flow{justify-content:flex-start;gap:8px 10px;font-size:17px}
+.services-hub-page .sh-card-no,.services-hub-page .sh-type,.services-hub-page .sh-badges b,.services-hub-page .sh-offer-group-head small,.services-hub-page .sh-offer-badge,.services-hub-page .sh-offer-visual i,.services-hub-page .sh-offer-visual b,.services-hub-page .sh-offer-target>strong,.services-hub-page .sh-offer-target span,.services-hub-page .sh-offer-result small,.services-hub-page .sh-choice-grid li>span,.services-hub-page .sh-priority-steps span,.services-hub-page .sh-process-grid span,.services-hub-page .sh-chat .answer small{font-size:17px}
+.services-hub-page .sh-finder-grid h3,.services-hub-page .sh-priority-steps h3,.services-hub-page .sh-process-grid h3{font-size:22px}
+.services-hub-page .sh-offer-card h3,.services-hub-page .sh-industry-grid h3{font-size:23px}
+.services-hub-page .sh-offer-group-head>span{width:46px;height:46px;font-size:19px}
+.services-hub-page .sh-offer-group-head h3{font-size:25px}
+.services-hub-page .sh-offer-group-head p,.services-hub-page .sh-offer-copy,.services-hub-page .sh-offer-result b,.services-hub-page .sh-choice-grid p,.services-hub-page .sh-industry-grid .target,.services-hub-page .sh-finder-grid p,.services-hub-page .sh-industry-grid article>p:not(.target),.services-hub-page .sh-priority-steps p,.services-hub-page .sh-process-grid p,.services-hub-page .sh-consulting-grid>div>p,.services-hub-page .sh-final-card>p{font-size:18px}
+.services-hub-page .sh-offer-copy{min-height:0}
+.services-hub-page .sh-offer-visual{grid-template-columns:74px 1fr}
+.services-hub-page .sh-offer-visual svg{width:74px;height:58px}
+.services-hub-page .sh-card-links a,.services-hub-page .sh-industry-grid article>a,.services-hub-page .sh-offer-card>a,.services-hub-page .sh-choice-grid a{font-size:18px}
+.services-hub-page .sh-choice-grid li>span{width:42px;height:42px}
+.services-hub-page .sh-choice-cta strong{font-size:22px}
+.services-hub-page .sh-industry-grid .target{min-height:0}
+}
+.services-hub-page .section-head{max-width:920px}
+@media(max-width:767px){
+.services-hub-page .section-head{max-width:none}
+.services-hub-page .sh-hero h1 br{display:inline}
+}
