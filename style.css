@@ -2817,3 +2817,120 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,te
 .entity-enterprise-page .en-map-flow{position:static;grid-column:1/-1;display:flex;margin-top:8px}
 .entity-enterprise-page .en-map-flow span,.entity-enterprise-page .en-map-flow strong{font-size:16px}
 }
+/* Cases hub readability upgrade (2026-12-31): smallest text x2, clearer content blocks (same system as /enterprise) */
+/* 1. Section blocks */
+.cases-hub-page .ch-filter-section,.cases-hub-page .ch-situation-section,.cases-hub-page .ch-types-section{background:#e6efeb}
+.cases-hub-page main>.section{border-top:1px solid rgba(9,47,64,.1)}
+.cases-hub-page .section-head .section-title:after{content:"";display:block;width:76px;height:5px;margin:24px auto 0;border-radius:99px;background:linear-gradient(90deg,#12745c,#55cfaa)}
+.cases-hub-page .ch-desc{margin-top:20px;color:#4d665f;font-size:20px;line-height:1.7}
+.cases-hub-page .ch-kicker{font-size:18px;letter-spacing:.1em}.cases-hub-page .ch-kicker span{width:11px;height:11px}
+.cases-hub-page .section-head .ch-kicker{justify-content:center}
+
+/* 2. Hero */
+.cases-hub-page .ch-hero-grid>div:first-child>p{color:#dcece7;font-size:20px;line-height:1.75}
+.cases-hub-page .ch-hero-flow{padding:30px}
+.cases-hub-page .ch-flow-head small{font-size:18px;letter-spacing:.1em}
+.cases-hub-page .ch-flow-head strong{font-size:29px}
+.cases-hub-page .ch-hero-flow ol{gap:10px}
+.cases-hub-page .ch-hero-flow li{grid-template-columns:52px 1fr;gap:16px;padding:14px 16px;border:2px solid rgba(255,255,255,.2);background:rgba(255,255,255,.08)}
+.cases-hub-page .ch-hero-flow li>span{width:52px;height:52px;border-radius:12px;font-size:18px}
+.cases-hub-page .ch-hero-flow b{font-size:22px;line-height:1.3}
+.cases-hub-page .ch-hero-flow small{margin-top:4px;color:#d0e3dd;font-size:19px;line-height:1.4}
+
+/* 3. Filter */
+.cases-hub-page .ch-filters{gap:12px}
+.cases-hub-page .ch-filters button{min-height:54px;padding:0 22px;border:2px solid #bcd3ca;font-size:18px}
+.cases-hub-page .ch-filters button:hover,.cases-hub-page .ch-filters button.active{border-color:#12745c}
+.cases-hub-page .ch-filter-help{margin-top:20px;color:#4f625c;font-size:18px}
+
+/* 4. Real cases */
+.cases-hub-page .ch-real-grid{gap:24px}
+.cases-hub-page .ch-real-card{border:2px solid #bfd5cc;border-top:6px solid #12745c;box-shadow:0 14px 32px rgba(12,64,52,.1)}
+.cases-hub-page .ch-real-body{padding:26px}
+.cases-hub-page .ch-badges{gap:8px}
+.cases-hub-page .ch-badges span{padding:7px 13px;font-size:18px}
+.cases-hub-page .ch-real-body>small{margin:16px 0 6px;color:#566b64;font-size:18px}
+.cases-hub-page .ch-real-body h3{margin-bottom:20px;font-size:27px}
+.cases-hub-page .ch-real-body dl{grid-template-columns:96px 1fr;gap:0 12px;border-top:2px solid #dbe8e2}
+.cases-hub-page .ch-real-body dt,.cases-hub-page .ch-real-body dd{padding:13px 0;border-bottom:1px dashed #d3e2dc}
+.cases-hub-page .ch-real-body dt{font-size:18px}
+.cases-hub-page .ch-real-body dd{color:#4b6059;font-size:19px;line-height:1.55}
+.cases-hub-page .ch-real-body>a{min-height:58px;font-size:20px}
+
+/* 5. Situation cases */
+.cases-hub-page .ch-case-grid{gap:26px}
+.cases-hub-page .ch-case-card{border:2px solid #bfd5cc;box-shadow:0 14px 32px rgba(12,64,52,.1)}
+.cases-hub-page .ch-case-card>header{padding:26px 28px}
+.cases-hub-page .ch-case-card header>small{margin:14px 0 6px;color:#c4e8dc;font-size:18px}
+.cases-hub-page .ch-case-card h3{font-size:27px}
+.cases-hub-page .ch-case-body{padding:26px 28px}
+.cases-hub-page .ch-case-body>section{margin-bottom:0;padding:16px 0;border-bottom:1px dashed #d3e2dc}
+.cases-hub-page .ch-case-body>section:first-child{padding-top:0}
+.cases-hub-page .ch-case-body b{margin-bottom:9px;padding-left:11px;border-left:4px solid #2a9d7c;font-size:18px;line-height:1.3}
+.cases-hub-page .ch-case-body p{color:#4b6059;font-size:20px;line-height:1.6}
+.cases-hub-page .ch-case-body ul{gap:8px}
+.cases-hub-page .ch-case-body li{padding:10px 13px;border:1px solid #dbe7e2;font-size:18px;line-height:1.4}
+.cases-hub-page .ch-case-body .assets{margin:18px 0;padding:18px;border:2px solid #b5d8ca;border-bottom:2px solid #b5d8ca}
+.cases-hub-page .ch-case-body>a,.cases-hub-page .ch-card-links a{min-height:58px;border-width:2px;font-size:20px}
+
+/* 6. Order (dark) */
+.cases-hub-page .ch-principles{gap:22px}
+.cases-hub-page .ch-principles article{border:2px solid rgba(255,255,255,.24);border-top:6px solid #59cfac;background:rgba(255,255,255,.085);box-shadow:0 14px 30px rgba(0,0,0,.18)}
+.cases-hub-page .ch-principles span{font-size:18px}
+.cases-hub-page .ch-principles h3{font-size:25px}
+.cases-hub-page .ch-principles p{color:#d0e1dc}
+
+/* 7. Blueprint: 6 small boxes -> 3 x 2 readable boxes */
+.cases-hub-page .ch-blueprint{grid-template-columns:repeat(3,1fr);gap:22px 30px}
+.cases-hub-page .ch-blueprint li{min-height:0;padding:24px;border:2px solid #bfd5cc;border-top:6px solid #14745b;box-shadow:0 12px 28px rgba(12,64,52,.08)}
+.cases-hub-page .ch-blueprint li:not(:last-child):after{right:-24px;font-size:22px;font-weight:900;transform:translateY(-50%)}
+.cases-hub-page .ch-blueprint li:nth-child(3n):after{display:none}
+.cases-hub-page .ch-blueprint span{font-size:18px}
+.cases-hub-page .ch-blueprint h3{font-size:23px}
+.cases-hub-page .ch-blueprint p{margin:0;color:#4f625c;font-size:19px;line-height:1.55}
+
+/* 8. Types */
+.cases-hub-page .ch-type-grid{gap:22px}
+.cases-hub-page .ch-type-grid article{border:2px solid #bfd5cc;border-top:6px solid #178069;box-shadow:0 12px 30px rgba(12,64,52,.09)}
+.cases-hub-page .ch-type-grid article:nth-child(2){border-top-color:#267db5}.cases-hub-page .ch-type-grid article:nth-child(3){border-top-color:#725fa7}
+.cases-hub-page .ch-type-grid span{font-size:18px}
+.cases-hub-page .ch-type-grid h3{font-size:27px}
+.cases-hub-page .ch-type-grid a{padding-top:16px;border-top:2px dashed #d3e2dc;font-size:20px}
+
+/* 9. FAQ & final */
+.cases-hub-page .ch-faq-section .faq-item{border:2px solid #bfd5cc;box-shadow:0 8px 22px rgba(12,64,52,.07)}
+.cases-hub-page .ch-final>p{color:#d3e5df;font-size:20px}
+.cases-hub-page .ch-final .btn-kakao span{font-size:20px}
+.cases-hub-page .ch-final .btn-kakao .kakao-wordmark{font-size:14px}
+
+/* Tablet */
+@media(max-width:1100px){
+.cases-hub-page .ch-blueprint{grid-template-columns:repeat(2,1fr)}
+.cases-hub-page .ch-blueprint li:nth-child(3n):after{display:block}
+.cases-hub-page .ch-blueprint li:nth-child(2n):after{display:none}
+}
+/* Mobile */
+@media(max-width:768px){
+.cases-hub-page .section-head .section-title:after{margin:18px 0 0}
+.cases-hub-page .section-head .ch-kicker{justify-content:flex-start}
+.cases-hub-page .ch-desc,.cases-hub-page .ch-hero-grid>div:first-child>p{font-size:18px}
+.cases-hub-page .ch-kicker{font-size:17px}.cases-hub-page .ch-hero h1 br{display:inline}
+.cases-hub-page .ch-hero-flow{padding:20px}
+.cases-hub-page .ch-hero-flow li{grid-template-columns:46px 1fr;gap:13px;padding:13px}
+.cases-hub-page .ch-hero-flow li>span{width:46px;height:46px;font-size:17px}
+.cases-hub-page .ch-hero-flow b{font-size:20px}
+.cases-hub-page .ch-hero-flow small{font-size:17px}
+.cases-hub-page .ch-flow-head strong{font-size:25px}
+.cases-hub-page .ch-filters button{min-height:50px;padding:0 18px;font-size:17px}
+.cases-hub-page .ch-filter-help{font-size:17px}
+.cases-hub-page .ch-real-body h3,.cases-hub-page .ch-case-card h3,.cases-hub-page .ch-type-grid h3{font-size:23px}
+.cases-hub-page .ch-principles h3,.cases-hub-page .ch-blueprint h3{font-size:22px}
+.cases-hub-page .ch-badges span,.cases-hub-page .ch-real-body>small,.cases-hub-page .ch-real-body dt,.cases-hub-page .ch-case-card header>small,.cases-hub-page .ch-case-body b,.cases-hub-page .ch-case-body li,.cases-hub-page .ch-principles span,.cases-hub-page .ch-blueprint span,.cases-hub-page .ch-type-grid span,.cases-hub-page .ch-flow-head small{font-size:17px}
+.cases-hub-page .ch-real-body dd,.cases-hub-page .ch-case-body p,.cases-hub-page .ch-blueprint p,.cases-hub-page .ch-type-grid a,.cases-hub-page .ch-real-body>a,.cases-hub-page .ch-case-body>a,.cases-hub-page .ch-card-links a,.cases-hub-page .ch-final>p{font-size:18px}
+.cases-hub-page .ch-real-body dl{grid-template-columns:1fr}
+.cases-hub-page .ch-real-body dt{padding:13px 0 0;border-bottom:0}
+.cases-hub-page .ch-real-body dd{padding:4px 0 13px}
+.cases-hub-page .ch-case-card>header,.cases-hub-page .ch-case-body{padding:22px 20px}
+.cases-hub-page .ch-blueprint{grid-template-columns:1fr;gap:34px}
+.cases-hub-page .ch-blueprint li:not(:last-child):after,.cases-hub-page .ch-blueprint li:nth-child(3n):after,.cases-hub-page .ch-blueprint li:nth-child(2n):after{display:block;right:auto;top:auto;bottom:-31px;left:50%;transform:translateX(-50%)}
+}
